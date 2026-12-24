@@ -1,0 +1,6 @@
+{
+  "name": "TripMate AI",
+  "description": "Your Journey, Your Way – Powered by Artificial Intelligence. Intelligent multi-agent travel planning, destination discovery, local food guides, interactive maps, budgets, and multilingual itineraries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
